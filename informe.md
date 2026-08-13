@@ -1,3 +1,4 @@
+
 ## Avance semana 1: se midieron 5 operaciones
 
 ## Conclusiones
@@ -15,3 +16,4 @@ Fue más rápido utilizar IA para analizar los datos, identificar las operacione
 
 ¿Cuándo te sirvió saber los comandos de Git?
 Saber los comandos de Git sirvió para crear la rama de trabajo, recuperar el informe, registrar los cambios mediante commits y mantener el trabajo organizado antes de enviarlo mediante un Pull Request.
+
