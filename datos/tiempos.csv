@@ -1,1 +1,6 @@
-"estacion,operacion,tiempo_seg" 
+estacion,operacion,tiempo_seg 
+12,construir,3600
+2,cortar,2780
+4,moldear,1890
+5,cortar,1914
+7,pulir,1945
